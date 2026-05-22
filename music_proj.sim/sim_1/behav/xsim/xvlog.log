@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/QADEER KHAN/Documents/music_proj/l3_tools/dac.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dac
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/QADEER KHAN/Documents/music_proj/l3_tools/audio/rom.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rom
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/QADEER KHAN/Documents/music_proj/l3_tools/testbench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pcm_testbench_v_tf

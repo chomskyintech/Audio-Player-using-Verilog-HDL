@@ -1,0 +1,10 @@
+0.6
+2019.1
+May 24 2019
+15:06:07
+C:/Users/QADEER KHAN/Documents/music_proj/l3_tools/audio/rom.v,1105070248,verilog,,C:/Users/QADEER KHAN/Documents/music_proj/music_proj.srcs/sources_1/new/seq.v,,rom,,,,,,,,
+C:/Users/QADEER KHAN/Documents/music_proj/l3_tools/dac.v,1105067708,verilog,,C:/Users/QADEER KHAN/Documents/music_proj/music_proj.srcs/sources_1/new/pcm.v,,dac,,,,,,,,
+C:/Users/QADEER KHAN/Documents/music_proj/l3_tools/testbench.v,1105071460,verilog,,,,pcm_testbench_v_tf,,,,,,,,
+C:/Users/QADEER KHAN/Documents/music_proj/music_proj.sim/sim_1/behav/xsim/glbl.v,1558713910,verilog,,,,glbl,,,,,,,,
+C:/Users/QADEER KHAN/Documents/music_proj/music_proj.srcs/sources_1/new/pcm.v,1762690413,verilog,,C:/Users/QADEER KHAN/Documents/music_proj/l3_tools/audio/rom.v,,pcm,,,,,,,,
+C:/Users/QADEER KHAN/Documents/music_proj/music_proj.srcs/sources_1/new/seq.v,1762690387,verilog,,C:/Users/QADEER KHAN/Documents/music_proj/l3_tools/testbench.v,,seq,,,,,,,,

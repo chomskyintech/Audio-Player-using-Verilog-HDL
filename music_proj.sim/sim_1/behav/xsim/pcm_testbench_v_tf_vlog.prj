@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../l3_tools/dac.v" \
+"../../../../music_proj.srcs/sources_1/new/pcm.v" \
+"../../../../l3_tools/audio/rom.v" \
+"../../../../music_proj.srcs/sources_1/new/seq.v" \
+"../../../../l3_tools/testbench.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,18 @@
+This "rom.wav" file was edited using GoldWave.
+It was then saved as 8-bit, mono, signed, as
+"rom.raw" which has only the raw data.
+
+The raw2ver program was used to generate the
+verilog block rom file:
+
+raw2ver rom.raw rom.v rom
+
+In order to do this, you need to open a Windows
+CMD shell, "cd" to the directory you are working
+in, and then enter the command as shown above.
+
+The resulting verilog file should be copied to
+your design directory, along with the DAC file.
+
+You must find your own sound.  If you use the
+example provided here, you will receive no credit.
